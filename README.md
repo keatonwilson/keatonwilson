@@ -32,6 +32,12 @@ Full-stack interactive map app for exploring Tucson’s taco scene — marker cl
 
 AI-powered admin pipeline that extracts structured menu data from restaurant photos using Claude Vision, with a staging review UI and direct promotion to the production database.
 
+<br/>
+
+**[monsoon_ears](https://github.com/keatonwilson/monsoon_ears)** &nbsp;·&nbsp; `Python` `Agentic AI` `Hardware`
+
+Hardware-software agentic framework for monitoring and summarizing Tucson radio — capturing live broadcasts and turning ambient signal into structured, queryable summaries.
+
 ---
 
 ## Tech Stack
